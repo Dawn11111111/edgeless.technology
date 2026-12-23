@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Checklist for semi-open communities with Pyramid and Hallway – edgeless.technology</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="pw-layer pw-wash" aria-hidden="true"></div>
+<div class="pw-layer pw-e" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">edgeless<span>.technology</span></a>
+    <span class="hint"><a href="./">All checklists</a></span>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap intro-sec">
+    <h1>Checklist for semi-open communities with Pyramid and Hallway</h1>
+    <p class="intro">A little preparation makes setup smoother. Reach out any time for guidance or ideas. We’re here to help.</p>
+  </div>
+  <div class="wrap">
+    <section class="sec">
+      <h2>Preparations</h2>
+      <p class="desc">Before you set up your community, you’ll need:</p>
+      <ul>
+        <li><input type="checkbox" id="i0-0"><label class="t" for="i0-0">A domain name that you control</label></li>
+        <li><input type="checkbox" id="i0-1"><label class="t" for="i0-1">A VPS (Virtual Private Server)</label></li>
+        <li><input type="checkbox" id="i0-2"><label class="t" for="i0-2">A Netlify account (for deploying your client interface)</label></li>
+        <li><input type="checkbox" id="i0-3"><label class="t" for="i0-3">Your npub (your public Nostr key) and a method for signing (e.g. a Nostr extension, a remote signer, or your nsec, which is your private key and must be kept secret)</label></li>
+        <li><input type="checkbox" id="i0-4"><label class="t" for="i0-4">A safe backup of your server login credentials, stored somewhere only you can access</label></li>
+        <li><input type="checkbox" id="i0-5"><label class="t" for="i0-5">A plan (What do you want the focus of your community to be? Do you want members-only spaces? Group-led curation?)</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Content and Service Sources</h2>
+      <p class="desc">These are the things that will populate your community’s interface and provide services for members. Some of these will not exist until after you launch your Pyramid, but you can decide on some features beforehand and make note after completing that step.</p>
+      <ul>
+        <li><input type="checkbox" id="i1-0"><label class="t" for="i1-0">Relay URLs (for your relay, subrelays, and external content providers; yours will exist after you launch Pyramid)</label></li>
+        <li><input type="checkbox" id="i1-1"><label class="t" for="i1-1">External websites (anything else on the web, such as wikis or personal websites)</label></li>
+        <li><input type="checkbox" id="i1-2"><label class="t" for="i1-2">Logos or images (usable on your relay server’s homepage and in your client interface, as branding)</label></li>
+        <li><input type="checkbox" id="i1-3"><label class="t" for="i1-3">Blossom servers (media hosting), specialized client interfaces, and other providers (where images will be hosted and where unsupported content will open)</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Launching Pyramid</h2>
+      <p class="desc">These basic instructions will get your relay hub up and operational. You can make changes and customizations at any time.</p>
+      <ul>
+        <li><input type="checkbox" id="i2-0"><label class="t" for="i2-0">Open your VPS terminal and install the relay server</label></li>
+        <li><input type="checkbox" id="i2-1"><label class="t" for="i2-1">Visit the provided IP address and follow the setup instructions</label></li>
+        <li><input type="checkbox" id="i2-2"><label class="t" for="i2-2">Point your domain at your VPS’s IP address, if you haven’t already</label></li>
+        <li><input type="checkbox" id="i2-3"><label class="t" for="i2-3">Visit the live relay interface and begin customizing the main relay and subrelays</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Launching Hallway</h2>
+      <p class="desc">Hallway is your community’s client interface. Deploy a preview first, then go live.</p>
+      <ul>
+        <li><input type="checkbox" id="i3-0"><label class="t" for="i3-0">Visit the Hallway deployer and sign in to Netlify</label></li>
+        <li><input type="checkbox" id="i3-1"><label class="t" for="i3-1">Assign content source, appearance, and service provider settings</label></li>
+        <li><input type="checkbox" id="i3-2"><label class="t" for="i3-2">Deploy to preview, then open the preview link to test</label></li>
+        <li><input type="checkbox" id="i3-3"><label class="t" for="i3-3">Deploy to production</label></li>
+        <li><input type="checkbox" id="i3-4"><label class="t" for="i3-4">Redirect from a subdomain (optional)</label></li>
+        <li><input type="checkbox" id="i3-5"><label class="t" for="i3-5">Fork your Hallway as an nsite, from the main menu, to reduce bandwidth usage (optional; an nsite is a website hosted on Nostr)</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>To invite your members</h2>
+      <p class="desc">Once your community is live, bring your first members in and make sure the experience works.</p>
+      <ul>
+        <li><input type="checkbox" id="i4-0"><label class="t" for="i4-0">Visit Doorstep or create a custom onboarding flow</label></li>
+        <li><input type="checkbox" id="i4-1"><label class="t" for="i4-1">Invite a test account and walk through joining as a new member</label></li>
+        <li><input type="checkbox" id="i4-2"><label class="t" for="i4-2">Fix anything that tripped up your test member</label></li>
+      </ul>
+    </section>
+  </div>
+  <section class="image-section">
+    <div class="wrap"><img src="assets/logo.jpg" alt="edgeless.technology logo"></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>edgeless.technology</span>
+    <span><a href="#top">back to top &uarr;</a></span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
