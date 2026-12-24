@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Checklist for a Hosted Chat Community with Flotilla (Easy) – edgeless.technology</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="pw-layer pw-wash" aria-hidden="true"></div>
+<div class="pw-layer pw-e" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">edgeless<span>.technology</span></a>
+    <span class="hint"><a href="./">All checklists</a></span>
+  </div>
+</header>
+<main id="top">
+  <div class="wrap intro-sec">
+    <h1>Checklist for a Hosted Chat Community with Flotilla (Easy)</h1>
+    <p class="intro">This checklist walks a group through setting up a chat community that Flotilla hosts for you. It’s based on Flotilla’s own guides (flotilla.social/articles). Plans and prices can change, so check flotilla.social/pricing before you start.</p>
+  </div>
+  <div class="wrap">
+    <section class="sec">
+      <h2>Preparations</h2>
+      <p class="desc">Before you start, you’ll need:</p>
+      <ul>
+        <li><input type="checkbox" id="i0-0"><label class="t" for="i0-0">A computer with a web browser (hosted spaces are created and paid for on the web or desktop app, and the iPhone and iPad app doesn’t include the hosting panel)</label></li>
+        <li><input type="checkbox" id="i0-1"><label class="t" for="i0-1">An email address and a password of at least 12 characters, or a safe place to store a key file (more on this in the next section)</label></li>
+        <li><input type="checkbox" id="i0-2"><label class="t" for="i0-2">A name, a subdomain, an icon and a short description for your space (the subdomain becomes the address, such as example.spaces.flotilla.social)</label></li>
+        <li><input type="checkbox" id="i0-3"><label class="t" for="i0-3">A plan (What do you want the focus of your community to be? Who should be able to join and read? Do you need media storage or voice and video?)</label></li>
+        <li><input type="checkbox" id="i0-4"><label class="t" for="i0-4">A way to pay if you choose a paid plan: a Lightning wallet connected through Nostr Wallet Connect, or a card</label></li>
+        <li><input type="checkbox" id="i0-5"><label class="t" for="i0-5">Optional: your own domain name and access to its DNS settings</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Create your profile</h2>
+      <p class="desc">Flotilla has no username and password. Your account is a Nostr key, and hosting belongs to that account.</p>
+      <ul>
+        <li><input type="checkbox" id="i1-0"><label class="t" for="i1-0">Visit app.flotilla.social and choose Create an account</label></li>
+        <li><input type="checkbox" id="i1-1"><label class="t" for="i1-1">Choose how to sign up: with an email and password, or by generating your own key</label></li>
+        <li><input type="checkbox" id="i1-2"><label class="t" for="i1-2">If you generate your own key, download the backup file (an encrypted version is available) and keep it somewhere safe, such as a password manager. There is no reset if it’s lost.</label></li>
+        <li><input type="checkbox" id="i1-3"><label class="t" for="i1-3">Fill out your profile (name, picture and bio are all optional)</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Create your hosted space</h2>
+      <ul>
+        <li><input type="checkbox" id="i2-0"><label class="t" for="i2-0">Open Settings → Hosting (or the Hosting section on your home page)</label></li>
+        <li><input type="checkbox" id="i2-1"><label class="t" for="i2-1">Choose Create a Space and enter the name, subdomain, icon and description</label></li>
+        <li><input type="checkbox" id="i2-2"><label class="t" for="i2-2">Choose a plan: Free ($0, up to 10 members, no media storage or video), Basic ($5 a month, up to 100 members, media storage and video included) or Growth ($25 a month, unlimited members). You can switch plans at any time.</label></li>
+        <li><input type="checkbox" id="i2-3"><label class="t" for="i2-3">If you chose a paid plan, add a payment method when asked</label></li>
+        <li><input type="checkbox" id="i2-4"><label class="t" for="i2-4">Wait about a minute for the relay to be ready. Flotilla joins you to the space and opens its hosting settings.</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Set up your space</h2>
+      <p class="desc">Open ‘Manage’ next to your space in the hosting panel to change these at any time.</p>
+      <ul>
+        <li><input type="checkbox" id="i3-0"><label class="t" for="i3-0">Under Features, switch on what you need: rooms, push notifications, media storage, and voice and video (media storage and video need the Basic or Growth plan)</label></li>
+        <li><input type="checkbox" id="i3-1"><label class="t" for="i3-1">Choose your access policy. New spaces are invite-only. Public read, public write and public join can each be switched on separately.</label></li>
+        <li><input type="checkbox" id="i3-2"><label class="t" for="i3-2">Create the rooms your community needs</label></li>
+        <li><input type="checkbox" id="i3-3"><label class="t" for="i3-3">Check your space’s details (space menu → Space Information → Edit) and update the name, description or image</label></li>
+        <li><input type="checkbox" id="i3-4"><label class="t" for="i3-4">Create roles for moderators, event hosts or other groups you want to identify (roles are labels only)</label></li>
+        <li><input type="checkbox" id="i3-5"><label class="t" for="i3-5">Use your own domain (optional): choose Add Domain, create a CNAME record at your registrar pointing to your Flotilla address, and wait for verification. Your space keeps working on its original address in the meantime. A bare root domain needs an ALIAS or ANAME record instead.</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Plan Your Moderation</h2>
+      <p class="desc">Moderation is handled inside the space itself, not in the hosting settings.</p>
+      <ul>
+        <li><input type="checkbox" id="i4-0"><label class="t" for="i4-0">Decide who your moderators and admins will be (a role label doesn’t give someone moderation powers; banning members and editing room permissions need an admin grant on the relay).</label></li>
+        <li><input type="checkbox" id="i4-1"><label class="t" for="i4-1">Learn where reports appear: space menu → View Reports, where you can dismiss a report, delete the message, or ban the member.</label></li>
+        <li><input type="checkbox" id="i4-2"><label class="t" for="i4-2">Learn how to ban and restore members: space menu → View Members, or a member’s profile.</label></li>
+        <li><input type="checkbox" id="i4-3"><label class="t" for="i4-3">Set room permissions where needed (restricted, private, hidden or closed).</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Invite your members</h2>
+      <p class="desc">Once your space is ready, bring your first members in and make sure the experience works.</p>
+      <ul>
+        <li><input type="checkbox" id="i5-0"><label class="t" for="i5-0">From the space menu, choose Create Invite, then copy the link or show the QR code</label></li>
+        <li><input type="checkbox" id="i5-1"><label class="t" for="i5-1">Remember that invite links are reusable: anyone with the link can join and pass it on.</label></li>
+        <li><input type="checkbox" id="i5-2"><label class="t" for="i5-2">Or add members directly by searching for their name or pasting their Nostr public key</label></li>
+        <li><input type="checkbox" id="i5-3"><label class="t" for="i5-3">Tell members how to join: on the web, or with the Flotilla apps for iPhone and Android. They can sign up with an email or bring an existing Nostr key.</label></li>
+        <li><input type="checkbox" id="i5-4"><label class="t" for="i5-4">Invite a test account and walk through joining as a new member</label></li>
+        <li><input type="checkbox" id="i5-5"><label class="t" for="i5-5">Fix anything that tripped up your test member</label></li>
+      </ul>
+    </section>
+    <section class="sec">
+      <h2>Keep it Running</h2>
+      <p class="desc">A few habits that keep a hosted space healthy.</p>
+      <ul>
+        <li><input type="checkbox" id="i6-0"><label class="t" for="i6-0">Confirm your payment method under Settings → Hosting. Autopay tries your Lightning wallet first, then your card.</label></li>
+        <li><input type="checkbox" id="i6-1"><label class="t" for="i6-1">Keep a working payment method on file: an unpaid invoice has a 7-day grace period, then your space is paused (your data, settings and members are kept).</label></li>
+        <li><input type="checkbox" id="i6-2"><label class="t" for="i6-2">Export a backup of your space now and then (hosting settings menu → export as a JSONL file).</label></li>
+        <li><input type="checkbox" id="i6-3"><label class="t" for="i6-3">Check your member count against your plan’s limit, and switch plans before you hit it.</label></li>
+        <li><input type="checkbox" id="i6-4"><label class="t" for="i6-4">Know where to get help: flotilla.social/support, or the Flotilla community chat.</label></li>
+      </ul>
+    </section>
+  </div>
+  <section class="image-section">
+    <div class="wrap"><img src="assets/logo.jpg" alt="edgeless.technology logo"></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>edgeless.technology</span>
+    <span><a href="#top">back to top &uarr;</a></span>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
